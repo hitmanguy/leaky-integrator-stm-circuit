@@ -4,6 +4,7 @@
 *.net
 *.fft
 *.op.raw
+*.db
 
 # Python artifacts
 __pycache__/
